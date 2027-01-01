@@ -79,27 +79,6 @@
 
 
 
-### 🔝Top Projects
-<p align="center">
-  <a  href="https://project-pawmart.netlify.app/" target="_blank">
-   <img width="202" height="73" alt="image" src="https://github.com/user-attachments/assets/f2f7b7e4-2ab6-485a-8c74-3a75147ba548" />
-
-  </a>
-  <a  href="https://hero-app-pha8.netlify.app/" target="_blank">
-    <img width="201" height="69" alt="image" src="https://github.com/user-attachments/assets/c13f5dfa-8b46-443b-9ef9-833695257376" />
-
-  </a>
-  <a  href="https://green-nest-planet.netlify.app/" target="_blank">
-    <img width="206" height="64" alt="image" src="https://github.com/user-attachments/assets/719fb8a3-5dc7-4788-be77-a4d5be1ef73e" />
-
-  </a>
-  <a  href="https://loanlink-app.netlify.app/" target="_blank">
-    <img width="214" height="71" alt="image" src="https://github.com/user-attachments/assets/f72cdd55-2733-4e11-a772-a2ab2686c003" />
-
-  </a>
-</p>
-
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
